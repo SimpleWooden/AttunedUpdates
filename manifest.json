@@ -34,7 +34,9 @@
       "releasedAt": "2026-12-08",
       "changelog": "Sidebar shell with appearance and zoom. As-built and design-document export with preview and granular selection. Package automation, app install logs, Tenant Tap import, snapshot coverage, compare split, and pivot search. Hybrid origin filter and the on-prem export tool.",
       "downloadUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.3.0/Attuned_0.3.0_x64-setup.exe",
-      "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.3.0/Attuned_0.3.0_portable.zip"
+      "sha256": "60350f929ebb2a4c823573c366c32a822f1f866fa3a6c22c83c57f2debf3f7e5",
+      "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.3.0/Attuned_0.3.0_portable.zip",
+      "portableSha256": "a72463f71a4c658f91ee8c433a2b409b3dafed7e05cadb39226c91648f681a14"
     }
   ]
 }
