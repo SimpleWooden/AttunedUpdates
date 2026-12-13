@@ -1,5 +1,5 @@
 {
-  "latest": "0.3.0",
+  "latest": "0.4.0",
   "cache": {
     "version": "2026-08-31",
     "updatedAt": "2026-08-31T02:41:00Z",
@@ -37,6 +37,15 @@
       "sha256": "60350f929ebb2a4c823573c366c32a822f1f866fa3a6c22c83c57f2debf3f7e5",
       "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.3.0/Attuned_0.3.0_portable.zip",
       "portableSha256": "a72463f71a4c658f91ee8c433a2b409b3dafed7e05cadb39226c91648f681a14"
+    },
+    {
+      "version": "0.4.0",
+      "releasedAt": "2026-12-13",
+      "changelog": "Add project imports a local AttunedTap capture into a normal project and snapshot 001. Assignment rows keep include and exclude, intent, and filter when the Graph assignment id is not a unique key. As-built choices stay with the project and snapshot, and repeated setting names show the configured choice.",
+      "downloadUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.0/Attuned_0.4.0_x64-setup.exe",
+      "sha256": "79bd3841e9524eceaf0ce9398b80d4ca7420eda5b99e8cb77716f70b18d3aa12",
+      "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.0/Attuned_0.4.0_portable.zip",
+      "portableSha256": "b72226126774fe9539da25cb5be0a701f06a5d0ffb67b1c01417eed1b7b767ff"
     }
   ]
 }
