@@ -41,11 +41,11 @@
     {
       "version": "0.4.0",
       "releasedAt": "2026-12-13",
-      "changelog": "Add project imports a local AttunedTap capture into a normal project and snapshot 001. Assignment rows keep include and exclude, intent, and filter when the Graph assignment id is not a unique key. As-built choices stay with the project and snapshot, and repeated setting names show the configured choice.",
+      "changelog": "Add project imports a local AttunedTap capture into a normal project and snapshot 001. Assignment rows keep include and exclude, intent, and filter when the Graph assignment id is not a unique key. As-built choices stay with the project and snapshot, and repeated setting names show the configured choice. Item checkboxes stay in the builder when a platform or content category is hidden.",
       "downloadUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.0/Attuned_0.4.0_x64-setup.exe",
-      "sha256": "79bd3841e9524eceaf0ce9398b80d4ca7420eda5b99e8cb77716f70b18d3aa12",
+      "sha256": "6e375cfd1c9e4505940ce2835003b37b30c72a0fd8d7b22fb2acea4ed60170db",
       "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.0/Attuned_0.4.0_portable.zip",
-      "portableSha256": "b72226126774fe9539da25cb5be0a701f06a5d0ffb67b1c01417eed1b7b767ff"
+      "portableSha256": "45a0897c6662a3495bcb49a4633ff539b0020dfd19f95daa044cefd909f80f3c"
     }
   ]
 }
