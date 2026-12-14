@@ -1,5 +1,5 @@
 {
-  "latest": "0.4.0",
+  "latest": "0.4.1",
   "cache": {
     "version": "2026-08-31",
     "updatedAt": "2026-08-31T02:41:00Z",
@@ -43,9 +43,18 @@
       "releasedAt": "2026-12-13",
       "changelog": "Add project imports a local AttunedTap capture into a normal project and snapshot 001. Assignment rows keep include and exclude, intent, and filter when the Graph assignment id is not a unique key. As-built choices stay with the project and snapshot, and repeated setting names show the configured choice. Item checkboxes stay in the builder when a platform or content category is hidden.",
       "downloadUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.0/Attuned_0.4.0_x64-setup.exe",
-      "sha256": "6e375cfd1c9e4505940ce2835003b37b30c72a0fd8d7b22fb2acea4ed60170db",
+      "sha256": "e1d8fd7b78fc82edfe6e5dcd58f04fffd0677822738a51b820ededf189ec8f0e",
       "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.0/Attuned_0.4.0_portable.zip",
-      "portableSha256": "45a0897c6662a3495bcb49a4633ff539b0020dfd19f95daa044cefd909f80f3c"
+      "portableSha256": "c9eef955606f0e73b522811e7253886d1f88283a51c2625482b1dd7be18d5e5c"
+    },
+    {
+      "version": "0.4.1",
+      "releasedAt": "2026-12-14",
+      "changelog": "Settings catalog labels show the configured Marymeade LAPS and BitLocker choice instead of Unknown or the setting id. As-built Prepared for and Prepared by stay with the selection, print on the title page only when filled, and clear on Reset.",
+      "downloadUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.1/Attuned_0.4.1_x64-setup.exe",
+      "sha256": "a2ca542395b8ef5412b2285d2d65a81f9700f7f82815796944d59dbca79a3cc1",
+      "portableUrl": "https://github.com/SimpleWooden/AttunedUpdates/releases/download/v0.4.1/Attuned_0.4.1_portable.zip",
+      "portableSha256": "ee9153cf5f7917da786b2bab1741b912fcd00ea8c63ba50c627f8fed3ac85a98"
     }
   ]
 }
